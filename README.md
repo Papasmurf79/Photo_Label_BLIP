@@ -189,7 +189,7 @@ The interface makes the system accessible to non-technical users by providing a 
 
 Users can drag and drop an image or click to upload.
 
-![Gradio Upload Interface](docs/gradio_interface.png)
+![Gradio Upload Interface](docs/gradio_interface.jpg)
 
 ---
 
@@ -201,7 +201,7 @@ Example result:
 
 > *"the image of a black panther in the dark"*
 
-![Gradio Caption Result](docs/gradio_caption_result.png)
+![Gradio Caption Result](docs/gradio_caption_result.jpg)
 
 ---
 
