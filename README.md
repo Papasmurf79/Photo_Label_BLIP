@@ -179,6 +179,34 @@ The model analyzes the visual content and generates a natural language descripti
 
 ---
 
+# 🖥 Gradio App Demo
+
+The project includes a lightweight interactive **Gradio web interface** that allows users to upload an image and instantly generate an AI caption using the BLIP vision-language model.
+
+The interface makes the system accessible to non-technical users by providing a simple drag-and-drop workflow.
+
+### Upload Interface
+
+Users can drag and drop an image or click to upload.
+
+![Gradio Upload Interface](docs/gradio_interface.png)
+
+---
+
+### Caption Generation Example
+
+After uploading an image, the model analyzes the visual content and generates a natural language description.
+
+Example result:
+
+> *"the image of a black panther in the dark"*
+
+![Gradio Caption Result](docs/gradio_caption_result.png)
+
+---
+
+This interface demonstrates how **vision-language models can be integrated into interactive AI applications**, enabling real-time multimodal inference directly in the browser.
+
 # 💡 Potential Future Improvements
 
 Future enhancements could include:
